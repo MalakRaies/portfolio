@@ -11,8 +11,34 @@ import leoni from "../assets/img/leoni_logo.jpeg";
 import atig from "../assets/img/atig_logo.jpeg";
 import shopify from "../assets/img/shopify_logo.png";
 import medical from "../assets/img/medical_logo.png";
+import exenoviax from "../assets/img/exenoviax_logo.png";
+import cybergenix from "../assets/img/cybergenix_logo.jpg";
+import { PawnModel } from "./models/PawnModel";
 
 const experiences = [
+    {
+        title: "Final Year Project Internship",
+        company_name: "Exenoviax, Tunisia",
+        icon: exenoviax,
+        iconBg: "#E6DEDD",
+        date: "February 2026 - June 2026",
+        points: [
+            "Design and development of Maivita, an intelligent digital platform dedicated to maternal health monitoring.",
+            "Technologies used: Flutter, Spring Boot, React.",
+        ],
+    },
+    {
+        title: "Advanced Internship",
+        company_name: "CyberGenix, France",
+        icon: cybergenix,
+        iconBg: "#383E56",
+        date: "June 2025 - September 2025",
+        points: [
+            "Participation in the analysis of functional and technical requirements.",
+            "Technologies used: Spring Boot, NextJs, React Native, PostgreSQL.",
+            "Work within an Agile/Scrum environment.",
+        ],
+    },
     {
         title: " Internship",
         company_name: "Atig Recruiting",
@@ -124,8 +150,13 @@ export const Experience = () => {
             <Container>
                 <div className="skill-header">
                     <h2>Experiences</h2>
+                    <div className="pawn-wrapper">
+                        <div className="pawn-container">
+                            <PawnModel />
+                        </div>
+                    </div>
                     <p>
-                        Like a pawn on its path to promotion, my journey has been one of steady growth. <br />Each step, challenge, and experience has helped me<br /> level up my skills and mindset.
+                        Like a pawn on its path to promotion, my journey has been one of steady growth. <br />Each step, challenge and experience has helped me<br /> level up my skills and mindset.
                     </p>
                 </div>
                 <Row className="align-items-center">

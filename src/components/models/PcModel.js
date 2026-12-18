@@ -3,7 +3,7 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, useGLTF, Bounds } from '@react-three/drei';
 
 export const PcModel = () => {
-  const { scene } = useGLTF('/models/pc/scene.gltf');
+  const { scene } = useGLTF(process.env.PUBLIC_URL +'/models/pc/scene.gltf');
 
   return (
     <Canvas
@@ -14,22 +14,22 @@ export const PcModel = () => {
       <directionalLight position={[5, 10, 5]} intensity={1} />
     
       <Suspense fallback={null}>
-        {/* Bounds va automatiquement centrer et zoomer sur ce qui est à l'intérieur */}
+        {}
         <Bounds fit margin={1.2}>
           <primitive 
             object={scene} 
-            scale={0.5}  // Ici tu peux ajuster la scale si besoin
+            scale={0.5}
             position={[0, 0, 0]}
           />
         </Bounds>
       </Suspense>
 
       <OrbitControls
-        enableZoom={false}       // Désactive zoom manuel
-        enablePan={false}        // Désactive déplacement manuel
-        autoRotate               // Rotation automatique activée
-        autoRotateSpeed={1}      // Vitesse de rotation auto
-        rotateSpeed={1}          // Vitesse rotation manuelle
+        enableZoom={false} 
+        enablePan={false} 
+        autoRotate 
+        autoRotateSpeed={1}
+        rotateSpeed={1}
       />
     </Canvas>
   );

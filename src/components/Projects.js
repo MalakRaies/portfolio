@@ -16,6 +16,11 @@ import handihopeImg1 from "../assets/projets/Handihope/01.png";
 import handihopeImg2 from "../assets/projets/Handihope/02.png";
 import handihopeImg3 from "../assets/projets/Handihope/03.png";
 import handihopeImg4 from "../assets/projets/Handihope/04.png";
+import handihopeImg5 from "../assets/projets/Handihope/08.png";
+import handihopeImg6 from "../assets/projets/Handihope/09.png";
+import handihopeImg7 from "../assets/projets/Handihope/10.png";
+import handihopeImg8 from "../assets/projets/Handihope/11.png";
+import handihopeImg9 from "../assets/projets/Handihope/12.png";
 import pfeImg1 from "../assets/projets/planification_pfe/03.jpg";
 import pfeImg2 from "../assets/projets/planification_pfe/04.jpg";
 import pfeImg3 from "../assets/projets/planification_pfe/06.jpg";
@@ -46,7 +51,14 @@ import spring1 from "../assets/projets/springboot/01.PNG";
 import spring2 from "../assets/projets/springboot/02.PNG";
 import spring3 from "../assets/projets/springboot/03.PNG";
 import spring4 from "../assets/projets/springboot/04.PNG";
-import apps from "../assets/projets/app.png";
+import storebook1 from "../assets/projets/storebook/01.png";
+import storebook2 from "../assets/projets/storebook/02.png";
+import storebook3 from "../assets/projets/storebook/03.png";
+import storebook4 from "../assets/projets/storebook/04.png";
+import storebook5 from "../assets/projets/storebook/05.png";
+import storebook6 from "../assets/projets/storebook/06.png";
+import storebook7 from "../assets/projets/storebook/07.png";
+import storebook8 from "../assets/projets/storebook/08.png";
 
 export const Projects = () => {
   const Webprojects = [
@@ -54,13 +66,18 @@ export const Projects = () => {
       title: "Handihope",
       description: "Assistance app for people with disabilities",
       imgUrl: projImg1,
-      images: [ projImg1,handihopeImg1, handihopeImg2, handihopeImg3,handihopeImg4]
+      images: [ handihopeImg1,handihopeImg7,projImg1, handihopeImg2, handihopeImg3,handihopeImg6,handihopeImg5,handihopeImg9,handihopeImg8]
     },
     {
-      title: "Planification PFE",
-      description: "Graduation project planning application",
+      title: "Graduation project planning application",
       imgUrl: projImg2,
       images: [projImg2,pfeImg1, pfeImg2, pfeImg3,pfeImg4]
+    },
+    {
+      title: "BookStore+",
+      description: "",
+      imgUrl: storebook1,
+      images: [storebook1, storebook2,storebook3,storebook4,storebook5,storebook6,storebook7,storebook8]
     },
     {
       title: "Online learning application",
@@ -79,11 +96,6 @@ export const Projects = () => {
       description: "",
       imgUrl: spring1,
       images: [spring1, spring2,spring3,spring4]
-    },
-    {
-      title: "Other Web Projects",
-      description: "",
-      imgUrl: apps,
     },
   ];
 

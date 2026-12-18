@@ -3,7 +3,7 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, useGLTF, Bounds } from '@react-three/drei';
 
 export const TableModel = () => {
-  const { scene } = useGLTF('/models/table/scene.gltf');
+  const { scene } = useGLTF(process.env.PUBLIC_URL +'/models/table/scene.gltf');
 
   if (!scene) {
     return <div>Loading model...</div>;

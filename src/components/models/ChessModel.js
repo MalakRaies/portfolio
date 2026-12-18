@@ -3,7 +3,7 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 
 export const ChessModel = () => {
-  const { scene } = useGLTF('/models/chess/scene.gltf');
+  const { scene } = useGLTF(process.env.PUBLIC_URL +'/models/chess/scene.gltf');
 
   return (
     <Canvas

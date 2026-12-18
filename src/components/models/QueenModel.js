@@ -3,7 +3,7 @@ import { Canvas } from '@react-three/fiber';
 import { OrbitControls, useGLTF } from '@react-three/drei';
 
 export const QueenModel = () => {
-  const { scene } = useGLTF('/models/queen/scene.gltf');
+  const { scene } = useGLTF(process.env.PUBLIC_URL +'/models/queen/scene.gltf');
 
   return (
     <Canvas
@@ -16,15 +16,15 @@ export const QueenModel = () => {
         <primitive 
           object={scene} 
           scale={8}
-          position={[0, 0, 0]} // Ajustez selon vos besoins
+          position={[0, 0, 0]}
         />
       </Suspense>
       <OrbitControls
-        enableZoom={false} // Désactive le zoom
-        enablePan={false} // Désactive le déplacement
-        autoRotate // Active la rotation automatique
-        autoRotateSpeed={1} // Vitesse de rotation automatique
-        rotateSpeed={1} // Vitesse de rotation manuelle
+        enableZoom={false}
+        enablePan={false}
+        autoRotate 
+        autoRotateSpeed={1} 
+        rotateSpeed={1} 
       />
     </Canvas>
   );
