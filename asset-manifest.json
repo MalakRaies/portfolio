@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.ee695d9d.css",
-    "main.js": "/portfolio/static/js/main.3e6d2d53.js",
-    "static/js/453.298f5782.chunk.js": "/portfolio/static/js/453.298f5782.chunk.js",
+    "main.css": "/portfolio/static/css/main.040669d2.css",
+    "main.js": "/portfolio/static/js/main.1eecb2dc.js",
+    "static/js/453.710e9c2d.chunk.js": "/portfolio/static/js/453.710e9c2d.chunk.js",
     "static/media/02.jpg": "/portfolio/static/media/02.579c20764f6b05c7e062.jpg",
     "static/media/01.PNG": "/portfolio/static/media/01.c7d4e5e80ffa57ab4eee.PNG",
     "static/media/03.PNG": "/portfolio/static/media/03.8a6d7bdf357728dad91f.PNG",
@@ -53,8 +53,10 @@
     "static/media/springboot.png": "/portfolio/static/media/springboot.229a53240f0e886447b2.png",
     "static/media/android.png": "/portfolio/static/media/android.13325f7e94a3cf5e5c5c.png",
     "static/media/11.png": "/portfolio/static/media/11.ed49ec1efffe13e28349.png",
+    "static/media/cybergenix_logo.jpg": "/portfolio/static/media/cybergenix_logo.27f492baca974a760147.jpg",
     "static/media/10.png": "/portfolio/static/media/10.68c36b95ff74766d7024.png",
     "static/media/java.png": "/portfolio/static/media/java.23470383957c5cf48df7.png",
+    "static/media/exenoviax_logo.png": "/portfolio/static/media/exenoviax_logo.c517b1e5c7b6a8193695.png",
     "static/media/revicons.eot": "/portfolio/static/media/revicons.a77de540a38981833f9e.eot",
     "static/media/revicons.ttf": "/portfolio/static/media/revicons.57fd05d4ae650374c8de.ttf",
     "static/media/atig_logo.jpeg": "/portfolio/static/media/atig_logo.58c18f025d9bec35d887.jpeg",
@@ -65,12 +67,12 @@
     "static/media/threejs.svg": "/portfolio/static/media/threejs.a02bc572667de670fbfb2173c0331d05.svg",
     "static/media/nav-icon1.svg": "/portfolio/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
     "static/media/nav-icon2.svg": "/portfolio/static/media/nav-icon2.178f497aa17b70c42df2a1a8c926ed01.svg",
-    "main.ee695d9d.css.map": "/portfolio/static/css/main.ee695d9d.css.map",
-    "main.3e6d2d53.js.map": "/portfolio/static/js/main.3e6d2d53.js.map",
-    "453.298f5782.chunk.js.map": "/portfolio/static/js/453.298f5782.chunk.js.map"
+    "main.040669d2.css.map": "/portfolio/static/css/main.040669d2.css.map",
+    "main.1eecb2dc.js.map": "/portfolio/static/js/main.1eecb2dc.js.map",
+    "453.710e9c2d.chunk.js.map": "/portfolio/static/js/453.710e9c2d.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.ee695d9d.css",
-    "static/js/main.3e6d2d53.js"
+    "static/css/main.040669d2.css",
+    "static/js/main.1eecb2dc.js"
   ]
 }
